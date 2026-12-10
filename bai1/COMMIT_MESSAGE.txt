@@ -1,0 +1,13 @@
+Commit đề xuất:
+
+fix(stack): sửa thứ tự LIFO và tối ưu thao tác lấy thùng
+
+- Giữ đỉnh ngăn xếp ở cuối list.
+- Dùng append() để push và pop() để lấy phần tử cuối trong O(1).
+- Kiểm tra chồng rỗng trong peek() và pop().
+- Giữ nguyên thông báo IndexError("ngăn xếp rỗng").
+- Bổ sung phân tích độ phức tạp và các trường hợp kiểm thử.
+
+Lệnh chạy:
+python chong_thung.py
+pytest -q
